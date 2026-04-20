@@ -1,0 +1,134 @@
+{
+    "project_id": "c4328e89-0c4f-400e-aadb-e0bbb51cbda1",
+    "commit_id": "fc18b6f5-6562-404c-acfd-15291c15c5f1",
+    "component": {
+        "name": "guide",
+        "id": "11397bfb-abbc-4d61-b080-7ca22edf498e",
+        "envelope": {
+            "id": "957572b5-ca86-4361-96cd-477cbe1c05c8",
+            "shape": "Cylinder",
+            "is_envelope": true,
+            "radius": 70,
+            "height": 70
+        },
+        "metadata": "",
+        "c_datum_frame": {
+            "id": "b95cf8cc-e8fc-4eb1-9165-461c37013530",
+            "source": "",
+            "rotation": [],
+            "translation": []
+        },
+        "geometric_features": [
+            {
+                "name": "guideA",
+                "id": "0d7d1068-7cdf-4e0e-9cde-b624b4bc3a8b",
+                "shape": {
+                    "id": "644da9f7-cb04-487a-8a50-a0fda722fb58",
+                    "shape": "Cylinder",
+                    "is_envelope": false,
+                    "radius": 60,
+                    "height": 70
+                },
+                "gf_datum_frame": {
+                    "id": "84becd70-7703-4432-a2ee-be91eb62ffe0",
+                    "source": "b95cf8cc-e8fc-4eb1-9165-461c37013530",
+                    "rotation": [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "translation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "tolerances": [
+                    {
+                        "name": "cyl6a",
+                        "id": "b29a3a98-6567-4e94-a4bf-0914f7b4ce16",
+                        "kind": "Cylindricity",
+                        "value": 0.5,
+                        "value_id": "eaad51fb-a3d2-4867-acec-25b099fdd30a",
+                        "prefix": "",
+                        "gtz": "",
+                        "binding": {
+                            "target_geofeat": "0d7d1068-7cdf-4e0e-9cde-b624b4bc3a8b",
+                            "target": "feat",
+                            "datum_geofeat": "0d7d1068-7cdf-4e0e-9cde-b624b4bc3a8b",
+                            "datum": "feat"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "guideB",
+                "id": "e14103b9-9560-42a9-8949-e24af2c93bbb",
+                "shape": {
+                    "id": "422ec4aa-aeb8-4a61-bfd4-11926c41e87a",
+                    "shape": "Circle",
+                    "is_envelope": false,
+                    "radius": 70
+                },
+                "gf_datum_frame": {
+                    "id": "fd6a2399-b20f-4709-bb36-15d6aa23b0ac",
+                    "source": "b95cf8cc-e8fc-4eb1-9165-461c37013530",
+                    "rotation": [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "translation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "tolerances": [
+                    {
+                        "name": "fla6b",
+                        "id": "d79e37b3-fedf-40bb-9eae-275aef6681d2",
+                        "kind": "Flatness",
+                        "value": 0.1,
+                        "value_id": "9a311abc-1bdd-4b7a-b22e-6108f3350c34",
+                        "prefix": "",
+                        "gtz": "",
+                        "binding": {
+                            "target_geofeat": "e14103b9-9560-42a9-8949-e24af2c93bbb",
+                            "target": "feat",
+                            "datum_geofeat": "e14103b9-9560-42a9-8949-e24af2c93bbb",
+                            "datum": "feat"
+                        }
+                    },
+                    {
+                        "name": "per6b",
+                        "id": "bdf3bfee-7056-4dbb-9b65-601e3bcec6b5",
+                        "kind": "Perpendicularity",
+                        "value": 0.1,
+                        "value_id": "d2c66a26-87d0-4248-90d0-5bca2e50ae77",
+                        "prefix": "",
+                        "gtz": "",
+                        "binding": {
+                            "target_geofeat": "e14103b9-9560-42a9-8949-e24af2c93bbb",
+                            "target": "feat",
+                            "datum_geofeat": "0d7d1068-7cdf-4e0e-9cde-b624b4bc3a8b",
+                            "datum": "deri"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}

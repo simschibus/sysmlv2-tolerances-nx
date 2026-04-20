@@ -1,0 +1,197 @@
+{
+    "project_id": "13098c96-9647-4c4d-b8a3-58e935fbfb73",
+    "commit_id": "2f6dc71a-3b6c-497f-b1f7-f4a964a06aab",
+    "component": {
+        "name": "piston",
+        "id": "9b66c69f-cf2d-4f7e-b59f-47e441729d6d",
+        "envelope": {
+            "id": "7d4905dc-c951-4aff-9e44-88aa6a3d2b60",
+            "shape": "Cylinder",
+            "is_envelope": true,
+            "radius": 55,
+            "height": 100
+        },
+        "metadata": "",
+        "c_datum_frame": {
+            "id": "f1e13465-dfe5-477b-ab1d-d7e22cb6aa6c",
+            "source": "",
+            "rotation": [],
+            "translation": []
+        },
+        "geometric_features": [
+            {
+                "name": "pistonBushing",
+                "id": "6c55fdb3-aab6-4cd5-9887-399ac47326cd",
+                "shape": {
+                    "id": "6bfe6b1f-b549-42bd-9e37-0ebf04836cc3",
+                    "shape": "Cylinder",
+                    "is_envelope": false,
+                    "radius": 15,
+                    "height": 110
+                },
+                "gf_datum_frame": {
+                    "id": "b09d6020-b5be-44ed-a926-d7dc438e49dc",
+                    "source": "f1e13465-dfe5-477b-ab1d-d7e22cb6aa6c",
+                    "rotation": [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        -1.0,
+                        0.0
+                    ],
+                    "translation": [
+                        0.0,
+                        -55.0,
+                        70.0
+                    ]
+                },
+                "tolerances": [
+                    {
+                        "name": "cyl5a",
+                        "id": "68dd6fac-f99d-4ffb-85c8-1e6a200f77ba",
+                        "kind": "Cylindricity",
+                        "value": 0.03,
+                        "value_id": "6371580b-78a7-445a-a8de-bd27bfc4c73e",
+                        "prefix": "",
+                        "gtz": "",
+                        "binding": {
+                            "target_geofeat": "6c55fdb3-aab6-4cd5-9887-399ac47326cd",
+                            "target": "feat",
+                            "datum_geofeat": "6c55fdb3-aab6-4cd5-9887-399ac47326cd",
+                            "datum": "feat"
+                        }
+                    },
+                    {
+                        "name": "per5a",
+                        "id": "a5273690-0d5a-49b4-aa07-a869f8b1bf43",
+                        "kind": "Perpendicularity",
+                        "value": 0.1,
+                        "value_id": "80c2b6c9-0d64-4060-a070-e58bcd0a8bf2",
+                        "prefix": "",
+                        "gtz": "",
+                        "binding": {
+                            "target_geofeat": "6c55fdb3-aab6-4cd5-9887-399ac47326cd",
+                            "target": "deri",
+                            "datum_geofeat": "7f289d63-b77b-4255-a289-fc9ce689abc8",
+                            "datum": "deri"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "pistonSkirt",
+                "id": "7f289d63-b77b-4255-a289-fc9ce689abc8",
+                "shape": {
+                    "id": "41036d3f-2e15-4c90-a376-3c1e8cc3594d",
+                    "shape": "Cylinder",
+                    "is_envelope": false,
+                    "radius": 55,
+                    "height": 100
+                },
+                "gf_datum_frame": {
+                    "id": "d5cd28fe-104e-4a66-903d-bb3751551206",
+                    "source": "f1e13465-dfe5-477b-ab1d-d7e22cb6aa6c",
+                    "rotation": [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "translation": [
+                        0.0,
+                        0.0,
+                        0.0
+                    ]
+                },
+                "tolerances": [
+                    {
+                        "name": "cyl5b",
+                        "id": "b6f43e20-728b-4a27-89c7-d6e4157e6631",
+                        "kind": "Cylindricity",
+                        "value": 0.07,
+                        "value_id": "1bb123d7-8ee5-43b4-81e3-f0395862395b",
+                        "prefix": "",
+                        "gtz": "",
+                        "binding": {
+                            "target_geofeat": "7f289d63-b77b-4255-a289-fc9ce689abc8",
+                            "target": "feat",
+                            "datum_geofeat": "7f289d63-b77b-4255-a289-fc9ce689abc8",
+                            "datum": "feat"
+                        }
+                    }
+                ]
+            },
+            {
+                "name": "pistonCrown",
+                "id": "e2607682-5b64-40d0-82cd-c0989e09606b",
+                "shape": {
+                    "id": "b161b0aa-3eb4-4a1a-b6d3-1c7906e67a60",
+                    "shape": "Circle",
+                    "is_envelope": false,
+                    "radius": 55
+                },
+                "gf_datum_frame": {
+                    "id": "c0f2b547-abd3-4403-aaaa-1ace904625da",
+                    "source": "f1e13465-dfe5-477b-ab1d-d7e22cb6aa6c",
+                    "rotation": [
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        1.0
+                    ],
+                    "translation": [
+                        0.0,
+                        0.0,
+                        100.0
+                    ]
+                },
+                "tolerances": [
+                    {
+                        "name": "psu5c",
+                        "id": "6a4fe3b8-a447-41b7-aa2e-3681eeb236b4",
+                        "kind": "ProfileSurface",
+                        "value": 0.03,
+                        "value_id": "1746003f-9f8f-4bc6-ae86-dcb51b1a738b",
+                        "prefix": "",
+                        "gtz": "",
+                        "binding": {
+                            "target_geofeat": "e2607682-5b64-40d0-82cd-c0989e09606b",
+                            "target": "feat",
+                            "datum_geofeat": "e2607682-5b64-40d0-82cd-c0989e09606b",
+                            "datum": "feat"
+                        }
+                    },
+                    {
+                        "name": "per5c",
+                        "id": "818107c1-c2c1-4388-a35b-a0a189b11033",
+                        "kind": "Perpendicularity",
+                        "value": 0.08,
+                        "value_id": "752b90cb-0104-45b4-a271-15805bd6abbe",
+                        "prefix": "",
+                        "gtz": "",
+                        "binding": {
+                            "target_geofeat": "e2607682-5b64-40d0-82cd-c0989e09606b",
+                            "target": "feat",
+                            "datum_geofeat": "7f289d63-b77b-4255-a289-fc9ce689abc8",
+                            "datum": "feat"
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+}
